@@ -9,13 +9,18 @@ Situs profil perusahaan (holding group) untuk **PT Babybelanja Berkah Bersama**.
 ## Struktur
 
 ```
-_config.yml              # konfigurasi situs (title, description, url)
+_config.yml              # konfigurasi situs (title, description, url, plugins)
 _layouts/default.html    # layout utama (head, header, konten, footer)
 index.html               # halaman utama (front matter + konten)
-404.html                 # halaman tidak ditemukan
+404.html                 # halaman tidak ditemukan (noindex, di luar sitemap)
+robots.txt               # aturan crawling + referensi sitemap
+favicon.ico              # favicon fallback (root)
 assets/css/style.css     # stylesheet
+assets/img/              # og-image.png, apple-touch-icon.png, favicon-*.png
 CNAME                    # domain kustom (babybelanja.com)
 ```
+
+`sitemap.xml` dibuat otomatis oleh plugin `jekyll-sitemap` saat build.
 
 ## Menjalankan secara lokal
 

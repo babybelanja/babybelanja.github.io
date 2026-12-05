@@ -3,7 +3,11 @@ description: Perusahaan induk (holding) yang menaungi dan mengembangkan merek-me
 url: https://babybelanja.com
 lang: id
 
+plugins:
+  - jekyll-sitemap
+
 exclude:
   - README.md
   - opencode.json
   - .gitignore
+  - docs
